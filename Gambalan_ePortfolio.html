@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Khia Gambalan - ePortfolio</title>
+<style>
+    :root {
+        --gold: #c9a227;
+        --charcoal: #1f2937;
+        --light: #f9f9f9;
+        --white: #ffffff;
+    }
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body {
+        font-family: 'Segoe UI', sans-serif;
+        background-color: var(--light);
+        color: var(--charcoal);
+        line-height: 1.6;
+    }
+    /* HEADER LAYOUT */
+    header {
+        display: flex;
+        flex-wrap: wrap;
+        background-color: var(--white);
+        box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    }
+    .photo-panel {
+        flex: 1;
+        min-width: 280px;
+        background-color: var(--charcoal);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 2rem;
+    }
+    .photo-panel img {
+        width: 100%;
+        max-width: 350px; /* Increased size */
+        height: auto;
+        border-radius: 10px;
+        border: 3px solid var(--gold);
+        box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+    }
+    .info-panel {
+        flex: 2;
+        padding: 2.5rem;
+        background-color: var(--white);
+    }
+    .info-panel h1 {
+        font-size: 2.8rem;
+        margin-bottom: 0.5rem;
+        color: var(--charcoal);
+    }
+    .tagline {
+        font-size: 1.2rem;
+        color: var(--gold);
+        margin-bottom: 1rem;
+        font-style: italic;
+    }
+    .contact {
+        margin-bottom: 1.5rem;
+    }
+    .contact a {
+        color: var(--gold);
+        text-decoration: none;
+    }
+    .contact a:hover {
+        text-decoration: underline;
+    }
+    /* SECTIONS */
+    section {
+        max-width: 1000px;
+        margin: 2rem auto;
+        padding: 1.8rem;
+        background: var(--white);
+        border-radius: 12px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        border-left: 5px solid var(--gold);
+        animation: fadeIn 0.8s ease;
+    }
+    section h2 {
+        color: var(--charcoal);
+        margin-bottom: 1rem;
+        position: relative;
+        padding-bottom: 0.3rem;
+    }
+    section h2::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 50px;
+        height: 3px;
+        background-color: var(--gold);
+    }
+    .job {
+        margin-bottom: 1.5rem;
+    }
+    ul {
+        list-style: none;
+    }
+    ul li::before {
+        content: "•";
+        color: var(--gold);
+        font-weight: bold;
+        margin-right: 8px;
+    }
+    footer {
+        text-align: center;
+        padding: 1rem;
+        margin-top: 2rem;
+        background: var(--charcoal);
+        color: var(--white);
+        font-size: 0.9rem;
+    }
+    @keyframes fadeIn {
+        from {opacity: 0; transform: translateY(10px);}
+        to {opacity: 1; transform: translateY(0);}
+    }
+    /* MOBILE */
+    @media (max-width: 768px) {
+        header {
+            flex-direction: column;
+            text-align: center;
+        }
+        .photo-panel {
+            padding: 1.5rem;
+        }
+        .photo-panel img {
+            max-width: 250px; /* slightly smaller for mobile */
+        }
+        .info-panel {
+            padding: 1.5rem;
+        }
+        .info-panel h1 {
+            font-size: 2rem;
+        }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <div class="photo-panel">
+        <img src="khia.png" alt="Khia Gambalan">
+    </div>
+    <div class="info-panel">
+        <h1>Khia Gambalan</h1>
+        <p class="tagline">Writer • Storyteller • Aspiring Beauty Queen</p>
+        <p class="contact">
+            📞 0967-380-3303 | 📧 <a href="mailto:gambalankhia@gmail.com">gambalankhia@gmail.com</a> | 📍 Barangay Minoyan, Murcia, 6129
+        </p>
+        <p>Passionate about inspiring and empowering others through creativity, leadership, and advocacy. Dedicated to balancing academic excellence with personal growth while embodying grace and resilience.</p>
+    </div>
+</header>
+
+<section class="experience">
+    <h2>Experience</h2>
+    <div class="job">
+        <h3>PsG Board Member</h3>
+        <p><em>College of Information and Communications Technology | 2022 – 2023</em></p>
+    </div>
+    <div class="job">
+        <h3>Associate Editor of CICT Press</h3>
+        <p><em>College of Information and Communications Technology | 2023 – 2024</em></p>
+    </div>
+    <div class="job">
+        <h3>Editor-in-Chief of CICT Press</h3>
+        <p><em>College of Information and Communications Technology | 2024 – 2026</em></p>
+    </div>
+    <div class="job">
+        <h3>Enrollment Data Entry</h3>
+        <p><em>STI West Negros University Admission | 2026</em></p>
+    </div>
+</section>
+
+<section class="education">
+    <h2>Education</h2>
+    <p><strong>Bachelor of Science in Information Technology</strong><br>STI West Negros University | 2022 – 2026</p>
+    <p><strong>STEM-Allied Medical Health</strong><br>University of Negros Occidental Recoletos | 2020 – 2022</p>
+</section>
+
+<section class="skills">
+    <h2>Skills</h2>
+    <ul>
+        <li>Creativity</li>
+        <li>Digital Marketing</li>
+        <li>Negotiation</li>
+        <li>Critical Thinking</li>
+    </ul>
+</section>
+
+<section class="languages">
+    <h2>Languages</h2>
+    <ul>
+        <li>English</li>
+        <li>Tagalog</li>
+        <li>Hiligaynon</li>
+    </ul>
+</section>
+
+<footer>
+    <p>&copy; 2025 Khia Gambalan. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
